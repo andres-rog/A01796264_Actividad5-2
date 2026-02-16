@@ -1,0 +1,4 @@
+TOTAL SALES COST
+------------------------------
+Total Cost:     $2,481.86
+Execution Time: 0.0003 seconds
